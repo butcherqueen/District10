@@ -1,0 +1,694 @@
+/*
+JESTER & KATIE'S FREE CSS TEMPLATE — CUSTOMIZED EDITION
+Original template: Katie (#106445) & Jester (#187561)
+Made based off of Katie's v2 free CSS template / should be considered v3.
+
+Please retain all credits below:
+Template made by jester (#187561) & katie (#106445).
+Additional inspiration/contributions credited in the original template:
+Pandora #144118
+Kat #94329
+tawny #251887
+Austin #43750
+Bobcat (#79288)
+Tserin (#2230)
+Atticus (#198107)
+
+District 10 theme: cold slate, weathered denim blue, deep earth brown, muted grass and warm cream.
+Responsive desktop and mobile background images are already installed.
+*/
+
+/* FONTS - Import from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+    --night: #1b2222;
+    --night-soft: #303b39;
+    --panel: rgba(27,34,34,.96);
+    --panel-soft: rgba(48,59,57,.95);
+    --gold: #788b87;
+    --gold-light: #c4d0c8;
+    --bronze: #765c45;
+    --ivory: #e5e4d8;
+    --muted: #b7c0b9;
+    --line: rgba(120,139,135,.55);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--ivory);
+}
+
+.topbar, .navbar {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* BACKGROUNDS
+   Responsive desktop and mobile artwork selected for this theme.
+*/
+@media screen and (min-width: 601px) {
+    body {
+        background:
+            linear-gradient(rgba(17, 25, 25, 0.36), rgba(17, 25, 25, 0.54)),
+            url('https://cdn.imgchest.com/files/84251acd06fc.jpg') center center / cover fixed;
+        background-color: #1b2222;
+        color: #e6e5d8;
+    }
+}
+@media screen and (max-width: 600px) {
+    body {
+        background:
+            linear-gradient(rgba(17, 25, 25, 0.36), rgba(17, 25, 25, 0.54)),
+            url('https://cdn.imgchest.com/files/1403439ca061.jpg') center center / cover fixed;
+        background-color: #1b2222;
+        color: #e6e5d8;
+    }
+}
+
+/* SCROLL BOXES */
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+::-webkit-scrollbar-track {
+    background: #171c17;
+}
+::-webkit-scrollbar-thumb {
+    background: #746443;
+    border: 1px solid #a58a55;
+}
+
+/* HEADERS */
+h1 {
+    color: #d8c99f !important;
+    font-size: 64px;
+    text-align: center !important;
+    font-family: 'Cormorant Garamond', serif;
+    text-shadow: 0 2px 12px #080d08;
+}
+h2 {
+    color: #d8c99f !important;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+}
+h3 {
+    color: #a58a55 !important;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+}
+
+/* LINKS */
+a:link, a:visited {
+    color: #d8c99f !important;
+    background: none !important;
+}
+a:hover {
+    color: #eee3c5 !important;
+    text-decoration: none !important;
+}
+
+/* MAIN PANEL */
+.container.main {
+    background: rgba(9, 12, 21, 0.76);
+    border: 1px solid rgba(201, 169, 110, 0.35);
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.45);
+    border-radius: 4px;
+}
+.col-md-9 {
+    background: transparent;
+}
+
+/* TOPBAR, NAVBAR & BREADCRUMB */
+.topbar {
+    background: #171c17 !important;
+    color: #d8c99f !important;
+    border: none !important;
+    border-bottom: 1px solid #746443 !important;
+    border-radius: 0 !important;
+}
+.navbar {
+    background: #252d24 !important;
+    color: #e8e7d9 !important;
+    border: none !important;
+    border-bottom: 1px solid #746443 !important;
+    border-radius: 0 !important;
+}
+.navbar li a {
+    color: #d8c99f !important;
+}
+.navbar li a:hover {
+    background: #3a4434 !important;
+    color: #eee3c5 !important;
+}
+.navbar-toggle {
+    border: none !important;
+    background: #252d24 !important;
+}
+.navbar-collapse {
+    box-shadow: none !important;
+    border-top: none !important;
+}
+.breadcrumb {
+    background: rgba(16, 19, 29, 0.96) !important;
+    color: #d8c99f !important;
+    border: none !important;
+    border-bottom: 1px solid #746443 !important;
+    border-radius: 0 !important;
+}
+.breadcrumb .active {
+    color: #e8e7d9 !important;
+}
+
+/* ALERTS */
+.alert {
+    background: #30392d !important;
+    color: #e8e7d9 !important;
+    border: 1px solid #746443 !important;
+    border-radius: 2px !important;
+    text-align: center !important;
+}
+.alert-warning {
+    background: #4c422e !important;
+    color: #eee3c5 !important;
+}
+.alert-danger {
+    background: #443d2b !important;
+    color: #e8dfcc !important;
+}
+.alert-success {
+    background: #344536 !important;
+    color: #e0e8d8 !important;
+}
+
+/* COMMENT BOX */
+div#commentBox {
+    background: rgba(16, 19, 29, 0.96) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: 2px !important;
+    color: #e8e7d9 !important;
+}
+.comment {
+    background: rgba(35, 38, 51, 0.96) !important;
+    border: none !important;
+    border-bottom: 1px solid rgba(201, 169, 110, 0.2) !important;
+    border-radius: 0 !important;
+    color: #e8e7d9 !important;
+    text-align: center !important;
+}
+.text-muted {
+    color: #b5b5a7 !important;
+}
+input.bad {
+    background: #443d2b !important;
+    color: #eee8d2 !important;
+}
+input.bad a {
+    color: #eee8d2 !important;
+}
+table#player.table hr {
+    display: none !important;
+}
+table#player.table div.xlarge {
+    margin-top: 10px !important;
+}
+
+/* SIDE PANELS */
+.panel {
+    background: rgba(16, 19, 29, 0.95) !important;
+    color: #e8e7d9 !important;
+    border: 1px solid rgba(201, 169, 110, 0.45) !important;
+    border-radius: 2px !important;
+    box-shadow: none !important;
+}
+
+/* PROGRESS BARS */
+.progress-bar {
+    background: #a58a55 !important;
+    border-radius: 0 !important;
+}
+.progress-bar-warning {
+    background: #8d7749 !important;
+    color: #171c17 !important;
+}
+.progress-bar-danger {
+    background: #76634a !important;
+    color: #eee8dc !important;
+}
+.progress-bar-success {
+    background: #657a52 !important;
+    color: #182018 !important;
+}
+.progress div {
+    color: #e8e7d9 !important;
+}
+.progress {
+    background: #343d31 !important;
+    color: #e8e7d9 !important;
+    border-radius: 0 !important;
+}
+
+/* ICON REPLACEMENT - WARNING
+   Original template placeholder retained; add your own image URL if desired.
+*/
+img[src$="icon_warning.png"] {
+    width: 24px !important;
+}
+
+/* CHAT */
+button#label_currentChannel {
+    border: 1px solid #746443 !important;
+    background: #252d24 !important;
+    color: #d8c99f !important;
+}
+div#chatMessageContainer {
+    border: 1px solid rgba(201, 169, 110, 0.35) !important;
+}
+.s-chat-message__pinned {
+    background-color: #3d3c2b !important;
+    color: #eee3c5 !important;
+    border: none !important;
+}
+.s-chat-message:nth-child(even) {
+    background: rgba(25, 29, 42, 0.96) !important;
+    border: none !important;
+}
+.s-chat-message:nth-child(odd) {
+    background: rgba(35, 38, 51, 0.96) !important;
+    border: none !important;
+}
+.s-chat-message_timestamp {
+    color: #a58a55 !important;
+}
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher,
+button.channelSwitcher.active {
+    background: #252d24 !important;
+    color: #d8c99f !important;
+    border: 1px solid #746443 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+div.emoteList.active {
+    background: #252d24 !important;
+    border: 1px solid #746443 !important;
+    box-shadow: none !important;
+}
+div.emoteList.active::before {
+    background: #252d24 !important;
+    border-top: none !important;
+    border: 1px solid #746443 !important;
+}
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+    background-color: #3d3c2b !important;
+    border-left: 6px solid #a58a55 !important;
+    color: #eee3c5 !important;
+}
+div#lblCharacterCounter {
+    color: #d8c99f !important;
+}
+html.nolayout {
+    background: none !important;
+}
+
+/* FAPA, KING DYNASTY, ETC. */
+.feature {
+    background: #30392d !important;
+    color: #e8e7d9 !important;
+    border: 2px solid #746443 !important;
+    border-radius: 2px !important;
+}
+div.left {
+    background: #252d24 !important;
+    color: #d8c99f !important;
+    border: 1px solid rgba(201, 169, 110, 0.35) !important;
+    border-radius: 2px !important;
+}
+.xsmall {
+    font-size: 14px !important;
+}
+
+/* LION INFO */
+.table {
+    background: rgba(0, 0, 0, 0.12);
+    border: none !important;
+    border-collapse: separate;
+    border-radius: 2px;
+}
+.top, .bottom, th {
+    background: #252d24 !important;
+    color: #d8c99f !important;
+    border: 1px solid rgba(201, 169, 110, 0.35) !important;
+    border-radius: 0 !important;
+}
+.bottom a:visited, .bottom a {
+    text-decoration: none !important;
+}
+.table .left {
+    background: rgba(25, 29, 42, 0.94) !important;
+    border-radius: 0 !important;
+}
+.inner-table .left {
+    background: #30392d !important;
+    border-radius: 0 !important;
+}
+.inner-table .right {
+    background: rgba(35, 38, 51, 0.96) !important;
+    border-radius: 0 !important;
+    color: #e8e7d9 !important;
+}
+.right_odd {
+    background: none !important;
+}
+
+/* CUSTOM KING TITLES
+   Codes made by Pandora #144118.
+   Codes may be edited, used in commissions or for personal use.
+   Please do not remove credit.
+   Leave TEXT as-is unless you want to add a custom title.
+*/
+#about > tbody > tr:nth-child(1) > td > div::after {
+    content: '';
+    font-size: 17px;
+}
+#about > tbody > tr:nth-child(1) > td > div::before {
+    content: '';
+    font-size: 17px;
+}
+
+/* DEN ICON IMAGE REPLACEMENTS
+   Original template image placeholders are intentionally left inactive.
+   Add a direct image URL to content:url(...) if you want custom icons.
+*/
+img[src$="icon_den_message.png"],
+img[src$="icon_den_gift.png"],
+img[src$="icon_den_trade.png"],
+img[src$="icon_den_wishlist.png"],
+img[src$="icon_den_viewtrade.png"],
+img[src$="icon_den_block.png"],
+img[src$="icon_den_friend.png"],
+img[src$="donator.png"] {
+    width: 24px !important;
+}
+
+/* LION AND USER AVATAR OPACITY */
+div#lion_image {
+    opacity: 1;
+    border-radius: 50%;
+    overflow: hidden;
+}
+table#player img {
+    opacity: 1;
+    border-radius: 50%;
+}
+
+/* LIODEN LOGO REPLACER
+   Keep the default logo. The original template's optional logo replacement
+   is not enabled, so the navbar will not show a broken image.
+*/
+
+/* TEXT BOXES & BUTTONS */
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+    background: #30392d !important;
+    border: 1px solid #746443 !important;
+    border-radius: 2px !important;
+    color: #e8e7d9 !important;
+    text-shadow: none !important;
+}
+input:focus, textarea:focus, select:focus {
+    border-color: #d8c99f !important;
+    outline: none !important;
+}
+
+/* CAVE NAMES */
+.cave-grid, .mound-grid {
+    background: rgba(25, 29, 42, 0.94) !important;
+    color: #d8c99f !important;
+    border: 1px solid rgba(201, 169, 110, 0.45) !important;
+    border-radius: 2px !important;
+}
+
+/* CAVE & MOUND COVERS
+   The optional image replacements are left inactive so your own cave art
+   and the normal Lioden images continue to display.
+*/
+
+/* KING DYNASTY / PRIDE DYNASTY / ACHIEVEMENTS / SHOWCASE
+   Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329.
+   Codes may be edited, used in commissions or for personal use.
+   Please do not remove credit.
+*/
+
+/* CAVE COMPATIBILITY */
+.featured-lion {
+    background: rgba(25, 29, 42, 0.96) !important;
+    color: #d8c99f !important;
+    border: 1px solid #746443 !important;
+    border-radius: 0 !important;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 640px;
+    font-weight: bold;
+    font-size: 14px;
+}
+table#pride.table,
+table#pride.table a,
+table#pride.table a:visited {
+    color: #e8e7d9 !important;
+}
+table#pride.table .xsmall {
+    font-size: 12px !important;
+}
+
+/* OPTIONAL FEATURED LION TEXTURE
+   This is intentionally inactive until you add a texture image URL.
+*/
+div.lion-image-block > img[src$="blank.png"] {
+    background-color: #746443 !important;
+    filter: opacity(0.2) !important;
+}
+
+/* CUSTOM FOOTNOTE ICONS - MADE BY PANDORA
+   Codes made by Pandora #144118.
+   Codes may be edited, used in commissions or for personal use.
+   Please do not remove credit.
+   Image replacements are not enabled by default.
+*/
+img[src$="footmut.png"],
+img[src$="foothunt.png"],
+img[src$="footheir.png"],
+img[src$="footbreed.png"],
+img[src$="footx.png"],
+img[src$="footbio.png"],
+img[src$="footinfertile.png"] {
+    width: 20px !important;
+}
+
+/* BADGES */
+.badge {
+    background: #746443 !important;
+    color: #171c17 !important;
+}
+
+/* NO LINK UNDERLINE */
+.footer a:link, .footer a:visited, .footer a:active {
+    border-bottom: none !important;
+}
+td.bottom a, th a {
+    border-bottom: none !important;
+}
+
+/* BOXES
+   Box1, Box2 and Box3 can be repeated in your den HTML.
+   Original template structure and class names retained.
+*/
+.boxcontainer {
+    background: none;
+    min-height: 75px;
+    padding: 0;
+    display: block;
+    transition: 1s;
+}
+.boxcontainer:hover {
+    min-height: 250px;
+}
+.Box1, .Box2, .Box3 {
+    background: rgba(16, 19, 29, 0.96) !important;
+    color: #e8e7d9 !important;
+    border: 1px solid #746443 !important;
+    border-radius: 2px !important;
+    padding: 5px;
+    height: 75px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    transition: 1s;
+}
+.Box1 {
+    float: left;
+    width: 100%;
+}
+.Box2 {
+    float: right;
+    width: 30%;
+}
+.Box3 {
+    float: right;
+    width: 65%;
+}
+.Box1:hover, .Box2:hover, .Box3:hover {
+    overflow-y: auto;
+    height: 250px;
+}
+
+/* MOBILE ONLY BOXES */
+.mobilebox {
+    background: rgba(16, 19, 29, 0.96) !important;
+    border: 1px solid #746443 !important;
+    border-radius: 2px !important;
+    color: #e8e7d9 !important;
+    margin: 10px;
+    padding: 10px;
+    min-height: 155px;
+    width: 80%;
+    overflow: auto;
+}
+@media only screen and (min-width: 1200px) {
+    .mobilebox, .mobcontainer {
+        display: none !important;
+    }
+}
+@media only screen and (max-width: 1199px) {
+    .Box1, .Box2, .Box3, .boxcontainer {
+        display: none !important;
+    }
+    .mobilebox, .mobcontainer {
+        display: block !important;
+    }
+}
+@media only screen and (max-width: 767px) {
+    .container.main .hidden-xs {
+        display: block !important;
+    }
+}
+
+/* QUALITY OF LIFE CODES
+   Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329.
+   Codes may be edited, used in commissions or for personal use.
+   Please do not remove credit.
+*/
+
+/* MEMBER ONLINE */
+.member-online {
+    background: #657a52;
+    border-radius: 0;
+    width: 40px !important;
+    height: 40px;
+    margin: -10px;
+    margin-left: 10px;
+}
+/* MEMBER OFFLINE */
+.member-offline {
+    background: #68705f;
+    border-radius: 0;
+    width: 40px !important;
+    height: 40px;
+    margin: -10px;
+    margin-left: 10px;
+    filter: saturate(0%);
+}
+
+/* ALL CURRENCY ICONS - also by kat and pandora
+   Original image replacement slots are left inactive.
+   Please retain the attribution if you later add your own icons.
+*/
+
+/* CUSTOM CURSOR
+   Optional: add cursor CSS below if desired.
+*/
+
+/* CREDIT - no touchy this part, the code will work just fine */
+.breadcrumb::after {
+    content: "css template by katie (#106445) & jester (#187561)";
+    color: #a58a55;
+    position: absolute;
+    right: 13%;
+    z-index: 100;
+}
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+    .breadcrumb::after {
+        right: 20%;
+    }
+}
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+    .breadcrumb::after {
+        right: 20%;
+    }
+}
+@media only screen and (max-width: 767px) {
+    .breadcrumb::after {
+        right: 22%;
+    }
+}
+
+
+
+/* ==========================================================
+   DISTRICT10 — CUSTOM THEME
+   Desktop background (>600px) and mobile background (<=600px)
+   ========================================================== */
+
+:root {
+    --night: #1b2222;
+    --night-soft: #303b39;
+    --panel: rgba(27,34,34,.96);
+    --panel-soft: rgba(48,59,57,.95);
+    --gold: #788b87;
+    --gold-light: #c4d0c8;
+    --bronze: #765c45;
+    --ivory: #e5e4d8;
+    --muted: #b7c0b9;
+    --line: rgba(120,139,135,.55);
+}
+
+body { color: #e5e4d8 !important; font-family: 'Montserrat', sans-serif; }
+
+@media screen and (min-width: 601px) {
+    body {
+        background: linear-gradient(rgba(17, 25, 25, .38), rgba(17, 25, 25, .56)),
+            url('https://cdn.imgchest.com/files/84251acd06fc.jpg') center center / cover fixed !important;
+        background-color: #1b2222 !important;
+    }
+}
+@media screen and (max-width: 600px) {
+    body {
+        background: linear-gradient(rgba(17, 25, 25, .34), rgba(17, 25, 25, .52)),
+            url('https://cdn.imgchest.com/files/1403439ca061.jpg') center center / cover fixed !important;
+        background-color: #1b2222 !important;
+    }
+}
+
+h1, h2 { color: #c4d0c8 !important; text-shadow: 0 2px 14px #080806 !important; }
+h3 { color: #788b87 !important; }
+a:link, a:visited { color: #c4d0c8 !important; }
+a:hover { color: #e5e4d8 !important; }
+.container.main { background: rgba(27,34,34,.96) !important; border-color: rgba(120,139,135,.55) !important; }
+.topbar, .navbar, .breadcrumb, .panel, div#commentBox { background-color: rgba(27,34,34,.96) !important; color: #e5e4d8 !important; border-color: rgba(120,139,135,.55) !important; }
+.topbar { border-bottom-color: #788b87 !important; }
+.navbar li a, .breadcrumb .active { color: #c4d0c8 !important; }
+.navbar li a:hover { background: #435b58 !important; color: #e5e4d8 !important; }
+.panel h3, .panel-heading { color: #c4d0c8 !important; }
+.progress-bar-success, .member-online, .badge { background: #788b87 !important; color: #1b2222 !important; }
+.progress div { color: #e5e4d8 !important; }
+button#label_currentChannel, button.channelSwitcher, button.channelSwitcher.active, input, textarea, select, button.button, a.btn.btn-default.button { background: rgba(48,59,57,.95) !important; border-color: #788b87 !important; color: #e5e4d8 !important; }
+input:focus, textarea:focus, select:focus { border-color: #c4d0c8 !important; }
+.s-chat-message__pinned { background-color: #435b58 !important; color: #e5e4d8 !important; }
+.s-chat-message:nth-child(even) { background: rgba(27,34,34,.96) !important; }
+.s-chat-message:nth-child(odd) { background: rgba(48,59,57,.95) !important; }
+.s-chat-message_timestamp { color: #c4d0c8 !important; }
+.top, .bottom, th, .table .left, .inner-table .left, div.left, .feature, .featured-lion, .cave-grid, .mound-grid { background: rgba(48,59,57,.95) !important; color: #c4d0c8 !important; border-color: rgba(120,139,135,.55) !important; }
+.inner-table .right, .Box1, .Box2, .Box3, .mobilebox { background: rgba(27,34,34,.96) !important; color: #e5e4d8 !important; border-color: #788b87 !important; }
+.member-offline { background: #765c45 !important; }
+::-webkit-scrollbar-track { background: #1b2222 !important; }
+::-webkit-scrollbar-thumb { background: #788b87 !important; border-color: #765c45 !important; }
+.feature { color: #e5e4d8 !important; }
+.breadcrumb::after { color: #c4d0c8 !important; }
